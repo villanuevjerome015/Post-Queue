@@ -1,5 +1,7 @@
 # Post Queue
 
+![Post Queue on a phone: Today, Calendar and Queue screens with sample data](docs/screenshot.png)
+
 A small app for people who post short videos to more than one place. It keeps track of what to post today, what is already up on YouTube, Instagram and TikTok, and which days are still empty.
 
 **It does not post for you.** You upload in each app as usual, then tick it in Post Queue.

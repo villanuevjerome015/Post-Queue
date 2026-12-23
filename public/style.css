@@ -15,7 +15,7 @@ label { display:block; font-size:13px; color:var(--dim); margin:10px 0 4px; }
 .row > * { flex:0 0 auto; }
 .two > * { flex:1; min-width:0; }
 .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px; margin-bottom:10px; }
-.card .head { display:flex; justify-content:space-between; gap:8px; align-items:start; }
+.card .head, .card.head { display:flex; justify-content:space-between; gap:8px; align-items:start; }
 .title { font-weight:700; overflow-wrap:anywhere; }
 .meta { font-size:13px; color:var(--dim); }
 .late { color:var(--bad); }

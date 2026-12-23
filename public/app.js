@@ -10,7 +10,7 @@ const h = (tag, props = {}, ...kids) => {
     else if (k in el) el[k] = v;
     else el.setAttribute(k, v);
   }
-  el.append(...kids.flat().filter((x) => x !== null && x !== false && x !== undefined));
+  el.append(...kids.flat(Infinity).filter((x) => x !== null && x !== false && x !== undefined));
   return el;
 };
 
